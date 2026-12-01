@@ -1,0 +1,18 @@
+[04-Jun-2019 02:56:46 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[04-Jun-2019 02:56:46 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[11-Jun-2019 00:15:19 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[11-Jun-2019 00:15:19 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[13-Jun-2019 01:55:42 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[13-Jun-2019 01:55:42 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[16-Jun-2019 20:25:02 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 108 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[16-Jun-2019 20:25:02 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[09-Jul-2019 06:07:48 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[09-Jul-2019 06:07:48 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[09-Jul-2019 14:12:45 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[09-Jul-2019 14:12:45 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[10-Jul-2019 08:26:44 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[10-Jul-2019 08:26:44 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[13-Jul-2019 06:19:12 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 108 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[13-Jul-2019 06:19:12 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[15-Jul-2019 22:17:20 PRC] PHP Warning:  preg_replace(): Compilation failed: missing terminating ] for character class at offset 249 in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
+[15-Jul-2019 22:17:20 PRC] PHP Warning:  strlen() expects parameter 1 to be string, array given in /home/radardin/public_html/index.php(10) : runtime-created function on line 1
