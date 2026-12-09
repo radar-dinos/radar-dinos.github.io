@@ -57,7 +57,7 @@
 
 
 				const loader = new STLLoader();
-				loader.load( './x22.stl', function ( geometry ) {
+				loader.load( 'https://github.com/radar-dinos/radar-dinos.github.io/releases/download/ThreeD/x22.stl', function ( geometry ) {
 
 					const material = new THREE.MeshPhongMaterial( { color: 0x003355, specular: 0x111111, shininess: 400 } );
 					const mesh = new THREE.Mesh( geometry, material );
